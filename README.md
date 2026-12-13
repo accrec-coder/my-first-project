@@ -7,3 +7,9 @@ This repository contains a test file to practice basic Git commands like add, co
 
 ## Author
 - accrec-coder
+
+## Skills
+- Git
+- GitHub
+- Command Line
+
